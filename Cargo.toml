@@ -1,0 +1,12 @@
+[package]
+name = "linkedlist"
+version = "0.1.0"
+edition = "2021" # Note: As of early 2026, 2024 is stable, but 2021 is most common
+
+[dev-dependencies]
+# Move criterion here so it's only used during testing/benchmarking
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "linked_list_bench"
+harness = false
